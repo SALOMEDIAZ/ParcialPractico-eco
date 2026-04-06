@@ -1,0 +1,21 @@
+[
+  {
+    "id": "u1",
+    "email": "consumidor@demo.com",
+    "password": "demo123",
+    "role": "consumidor"
+  },
+  {
+    "id": "u2",
+    "email": "tienda@demo.com",
+    "password": "demo123",
+    "role": "tienda",
+    "storeId": "s1"
+  },
+  {
+    "id": "u3",
+    "email": "repartidor@demo.com",
+    "password": "demo123",
+    "role": "repartidor"
+  }
+]

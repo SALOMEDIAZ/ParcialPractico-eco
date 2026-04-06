@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App tienda</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="app app--tienda">
+  <header class="topbar">
+    <h1>Panel tienda</h1>
+    <p class="topbar-sub">Administración</p>
+  </header>
+
+  <main class="main">
+    <section id="login-section" class="panel">
+      <p class="hint">Demo: tienda@demo.com / demo123</p>
+      <label class="field-label" for="email">Email</label>
+      <input id="email" type="email" value="tienda@demo.com" placeholder="tienda@demo.com" autocomplete="username" />
+      <label class="field-label" for="password">Contraseña</label>
+      <input id="password" type="password" value="demo123" placeholder="••••••••" autocomplete="current-password" />
+      <div class="btn-row">
+        <button id="btn-login" type="button" class="btn btn-primary">Entrar</button>
+      </div>
+      <div id="login-msg" class="msg"></div>
+    </section>
+
+    <section id="app-section" class="hidden">
+      <div id="user-bar" class="user-chip"></div>
+      <nav class="nav" aria-label="Secciones">
+        <button type="button" class="nav-btn" data-view="panel">Mi tienda</button>
+        <button type="button" class="nav-btn" data-view="productos">Productos</button>
+        <button type="button" id="btn-salir" class="nav-btn nav-btn--ghost">Salir</button>
+      </nav>
+
+      <div id="view-panel" class="view">
+        <h2 class="section-title">Datos de la tienda</h2>
+        <div id="panel-info" class="card"></div>
+        <button type="button" id="btn-toggle-open" class="btn btn-primary">Abrir / cerrar pedidos</button>
+      </div>
+
+      <div id="view-productos" class="view hidden panel panel--flat">
+        <h2 class="section-title">Crear producto</h2>
+        <label class="field-label" for="p-nombre">Nombre</label>
+        <input id="p-nombre" placeholder="Ej. Pizza familiar" />
+        <label class="field-label" for="p-precio">Precio (COP)</label>
+        <input id="p-precio" type="number" min="0" step="100" placeholder="15000" />
+        <label class="field-label" for="p-desc">Descripción</label>
+        <textarea id="p-desc" rows="2" placeholder="Ingredientes o detalles"></textarea>
+        <button type="button" id="btn-crear-producto" class="btn btn-primary">Guardar producto</button>
+        <h2 class="section-title section-title--spaced">Catálogo</h2>
+        <div id="lista-productos"></div>
+      </div>
+
+      <div id="app-msg" class="msg"></div>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+
+</html>

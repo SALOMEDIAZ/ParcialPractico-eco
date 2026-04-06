@@ -1,0 +1,16 @@
+[
+  {
+    "id": "s1",
+    "name": "Pizzería Central",
+    "description": "Pizzas y pastas artesanales.",
+    "open": false,
+    "ownerUserId": "u2"
+  },
+  {
+    "id": "s2",
+    "name": "Mercado Verde",
+    "description": "Frutas, verduras y orgánicos.",
+    "open": true,
+    "ownerUserId": "u2"
+  }
+]

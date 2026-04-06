@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p1",
+    "storeId": "s1",
+    "name": "Pizza Margarita",
+    "price": 12900,
+    "description": "Tomate, mozzarella, albahaca"
+  },
+  {
+    "id": "p2",
+    "storeId": "s1",
+    "name": "Pizza Napolitana",
+    "price": 15900,
+    "description": "Anchoas, alcaparras"
+  },
+  {
+    "id": "p3",
+    "storeId": "s2",
+    "name": "Ensalada César",
+    "price": 8900,
+    "description": "Lechuga, pollo, parmesano"
+  }
+]

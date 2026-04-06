@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App consumidor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="app app--consumidor">
+  <header class="topbar">
+    <h1>Pedidos</h1>
+    <p class="topbar-sub">App consumidor</p>
+  </header>
+
+  <main class="main">
+    <section id="login-section" class="panel">
+      <p class="hint">Demo: consumidor@demo.com / demo123</p>
+      <form id="login-form" action="#" method="post">
+        <label class="field-label" for="c-email">Email</label>
+        <input id="c-email" name="c-email" type="email" value="consumidor@demo.com" placeholder="tu@email.com" autocomplete="username" />
+        <label class="field-label" for="c-password">Contraseña</label>
+        <input id="c-password" name="c-password" type="password" value="demo123" placeholder="••••••••" autocomplete="current-password" />
+        <div class="btn-row">
+          <button id="btn-login" type="submit" class="btn btn-primary">Entrar</button>
+          <button id="btn-registro" type="button" class="btn btn-secondary">Registrarme</button>
+        </div>
+      </form>
+      <div id="login-msg" class="msg"></div>
+    </section>
+
+    <section id="app-section" class="hidden">
+      <div id="user-bar" class="user-chip" aria-live="polite"></div>
+      <nav class="nav" aria-label="Secciones">
+        <button type="button" class="nav-btn" data-view="tiendas">Tiendas</button>
+        <button type="button" class="nav-btn" data-view="carrito">Carrito</button>
+        <button type="button" class="nav-btn" data-view="checkout">Checkout</button>
+        <button type="button" class="nav-btn" data-view="ordenes">Mis órdenes</button>
+        <button type="button" id="btn-salir" class="nav-btn nav-btn--ghost">Salir</button>
+      </nav>
+
+      <div id="view-tiendas" class="view">
+        <h2 class="section-title">Tiendas</h2>
+        <div id="lista-tiendas"></div>
+      </div>
+
+      <div id="view-tienda" class="view hidden">
+        <button type="button" id="btn-volver-tiendas" class="btn btn-link">← Volver a tiendas</button>
+        <h2 id="tienda-nombre" class="section-title"></h2>
+        <p id="tienda-desc" class="muted"></p>
+        <div id="lista-productos"></div>
+      </div>
+
+      <div id="view-carrito" class="view hidden">
+        <h2 class="section-title">Carrito</h2>
+        <div id="carrito-contenido"></div>
+      </div>
+
+      <div id="view-checkout" class="view hidden panel panel--flat">
+        <h2 class="section-title">Nueva orden</h2>
+        <label class="field-label" for="pay-method">Método de pago</label>
+        <select id="pay-method">
+          <option value="efectivo">Efectivo</option>
+          <option value="tarjeta">Tarjeta</option>
+          <option value="transferencia">Transferencia</option>
+        </select>
+        <label class="field-label" for="pay-address">Dirección de entrega</label>
+        <textarea id="pay-address" rows="3" placeholder="Calle, barrio, referencias…"></textarea>
+        <button type="button" id="btn-confirmar-orden" class="btn btn-primary">Confirmar orden</button>
+        <div id="checkout-msg" class="msg"></div>
+      </div>
+
+      <div id="view-ordenes" class="view hidden">
+        <h2 class="section-title">Mis órdenes</h2>
+        <div id="lista-ordenes"></div>
+      </div>
+
+      <div id="app-msg" class="msg"></div>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+
+</html>

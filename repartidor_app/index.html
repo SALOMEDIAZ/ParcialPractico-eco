@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App repartidor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="app app--repartidor">
+  <header class="topbar">
+    <h1>Entregas</h1>
+    <p class="topbar-sub">App repartidor</p>
+  </header>
+
+  <main class="main">
+    <section id="login-section" class="panel">
+      <p class="hint">Demo: repartidor@demo.com / demo123</p>
+      <label class="field-label" for="email">Email</label>
+      <input id="email" type="email" value="repartidor@demo.com" placeholder="repartidor@demo.com" autocomplete="username" />
+      <label class="field-label" for="password">Contraseña</label>
+      <input id="password" type="password" value="demo123" placeholder="••••••••" autocomplete="current-password" />
+      <div class="btn-row">
+        <button id="btn-login" type="button" class="btn btn-primary">Entrar</button>
+      </div>
+      <div id="login-msg" class="msg"></div>
+    </section>
+
+    <section id="app-section" class="hidden">
+      <div id="user-bar" class="user-chip"></div>
+      <nav class="nav" aria-label="Secciones">
+        <button type="button" class="nav-btn" data-view="disponibles">Disponibles</button>
+        <button type="button" class="nav-btn" data-view="mias">Mis aceptadas</button>
+        <button type="button" id="btn-salir" class="nav-btn nav-btn--ghost">Salir</button>
+      </nav>
+
+      <div id="view-disponibles" class="view">
+        <h2 class="section-title">Órdenes disponibles</h2>
+        <div id="lista-disponibles"></div>
+      </div>
+
+      <div id="view-detalle" class="view hidden">
+        <button type="button" id="btn-volver-lista" class="btn btn-link">← Volver a la lista</button>
+        <h2 class="section-title">Detalle de la orden</h2>
+        <div id="detalle-contenido" class="card"></div>
+        <button type="button" id="btn-aceptar" class="btn btn-primary">Aceptar orden</button>
+        <div id="detalle-msg" class="msg"></div>
+      </div>
+
+      <div id="view-mias" class="view hidden">
+        <h2 class="section-title">Mis órdenes aceptadas</h2>
+        <div id="lista-mias"></div>
+      </div>
+
+      <div id="app-msg" class="msg"></div>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+
+</html>
